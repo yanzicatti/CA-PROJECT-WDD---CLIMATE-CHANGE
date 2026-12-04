@@ -20,6 +20,7 @@
 .fact-box-style {
   background-color: #f1fdeb;
   border: 1px solid #7a7a7a;
+  border-radius: 0.3em;
 }
 
 .footer-bar {
